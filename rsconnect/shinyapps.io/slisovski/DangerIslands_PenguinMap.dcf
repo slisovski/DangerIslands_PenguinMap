@@ -1,0 +1,12 @@
+name: DangerIslands_PenguinMap
+title: DangerIslands_PenguinMap
+username: slisovski
+account: slisovski
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16243668
+bundleId: 11276401
+url: https://slisovski.shinyapps.io/DangerIslands_PenguinMap/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
